@@ -1,0 +1,3 @@
+<?php
+$livro = file_get_contents("alice.txt");
+print(substr_count($livro, "mente"));

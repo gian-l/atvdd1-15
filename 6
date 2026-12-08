@@ -1,0 +1,4 @@
+<?php
+$livro = file_get_contents("alice.txt");
+print("tamanho bytes: " . strlen($livro) . "\n");
+print("Tamanho caracteres: " . mb_strlen($livro));

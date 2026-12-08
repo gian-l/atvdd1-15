@@ -1,0 +1,12 @@
+<?php
+  $livro = file_get_contents("alice.txt");
+ $livro = mb_strtolower($livro);
+ print("Rei: " . substr_count($livro, "rei") . "\n");
+   preg_match_all('/\brei\b/u', $livro, $resultado);
+ print("Rei palavra inteira: " . count($resultado[0]) . "\n\n");
+ print("Gato: " . substr_count($livro, "gato") . "\n");
+     preg_match_all('/\bgato\b/u', $livro, $resultado);
+ print("Gato palavra inteira: " . count($resultado[0]) . "\n\n");
+   print("A: " . substr_count($livro, "a") . "\n");
+ preg_match_all('/\ba\b/u', $livro, $resultado);
+     print("A palavra inteira: " . count($resultado[0]));

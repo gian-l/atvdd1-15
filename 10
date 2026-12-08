@@ -1,0 +1,12 @@
+a)
+<?php
+$livro = file_get_contents("alice.txt");
+print(substr_count($livro, "alice") . "\n");
+$livrominus = mb_strtolower($livro);
+print(substr_count($livrominus, "alice"));
+
+b)
+<?php
+$livro = file_get_contents("alice.txt");
+$livrominus = mb_strtolower($livro);
+print(substr_count($livrominus, "alice"));

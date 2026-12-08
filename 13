@@ -1,0 +1,15 @@
+<?php
+    $livro = file_get_contents("alice.txt");
+   $livro = mb_strtolower($livro);
+  $personagens["Chapeleiro"] = substr_count($livro, "chapeleiro");
+    $personagens["Coelho"] = substr_count($livro, "coelho");
+ $personagens["Gato"] = substr_count($livro, "gato");
+  $personagens["Lagarta"] = substr_count($livro, "lagarta");
+ $personagens["Duquesa"] = substr_count($livro, "duquesa");
+   $personagens["Lebre"] = substr_count($livro, "lebre");
+  $personagens["Grifo"] = substr_count($livro, "grifo");
+ $personagens["Tartaruga"] = substr_count($livro, "tartaruga");
+   arsort($personagens);
+      foreach ($personagens as $nome => $quantidade) {
+      print(str_pad($nome, 15) . number_format($quantidade) . "\n");
+      }

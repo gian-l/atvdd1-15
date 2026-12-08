@@ -1,0 +1,11 @@
+<?php
+  $livro = file_get_contents("alice.txt");
+   $exclamacao = substr_count($livro, "!");
+ $interrogacao = substr_count($livro, "?");
+  print("exclamações: " . $exclamacao . "\n");
+   print("Interrogações: " . $interrogacao . "\n");
+ if ($exclamacao > $interrogacao) {
+    print("O livro é mais exclamativo.");
+ } else {
+    print("O livro é mais interrogativo.");
+}
